@@ -2030,7 +2030,6 @@
 [/17mqw.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/17ms.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/17neo.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/17oh.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/17ok.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/17only.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/17p.co/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -2855,7 +2854,6 @@
 [/258zw.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/25992.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/25az.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/25dir.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/25dx.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/25game.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/25kf.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -8974,7 +8972,6 @@
 [/adjdds.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/adjucai.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/adjwl.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/adjyc.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/adkjpx.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/adkwai.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/adl163.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -10019,7 +10016,6 @@
 [/aixin-life.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/aixinmusic.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/aixinwechat.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/aixinwu.org/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/aixiu.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/aixiuyingyu.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/aixq.cc/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -11945,7 +11941,6 @@
 [/atzjg.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/atzlinux.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/atzuche.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/au-daiwa.shop/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/aube-archi.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/aubemobile.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/aubor-ind.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -12509,7 +12504,6 @@
 [/b93a0ccdfcd1d26c.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/b9ad.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/b9bdc7d62dfb0e5e.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/b9noqayb1s.work/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/ba-hospital.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/ba1400.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/ba20db47708bc51f.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -14390,7 +14384,6 @@
 [/bifiv.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/big-bit.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/big-shanghai.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/bigaaa.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/bigaka.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/bigan.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/bigbaicai.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -15336,6 +15329,7 @@
 [/bjxzlou.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/bjyah.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/bjyald.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
+[/bjybzjx.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/bjyc.online/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/bjycwa.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/bjycxh.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -15597,6 +15591,7 @@
 [/bluetowngroup.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/bluetrum.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/bluewhaleremote.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
+[/blueyeeeee.xyz/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/bluezz.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/blwire.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/blxfc.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -17233,7 +17228,6 @@
 [/can-lead.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/can.tv/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/cana.space/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/canaan-creative.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/canaanmt.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/canalmuseum.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/canasy.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -17550,7 +17544,6 @@
 [/cbd-china.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/cbd0512.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/cbd263.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/cbdcn.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/cbdio.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/cbdstest.download.prss.microsoft.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/cbdz13.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -20528,7 +20521,6 @@
 [/chinauwei.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/chinava.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/chinavalin.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/chinavas.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/chinavcpe.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/chinavfx.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/chinavideo.org/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -21531,7 +21523,6 @@
 [/cleverschool.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/clewm.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/clfcgc.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/clfdked.icu/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/clfile.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/clfzsn.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/clgcxs.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -22754,7 +22745,6 @@
 [/cnszjlt.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/cnszxw.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/cnszyzz.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/cntagore.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/cntaiping.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/cntally.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/cntangka.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -28390,7 +28380,6 @@
 [/douyabo.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/douyadaili.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/douyin.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/douyin766.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/douyinact.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/douyinact.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/douyincdn.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -31802,7 +31791,6 @@
 [/faniuwenda.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/fanjianhome.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/fanjinyan.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/fanjunyang.zone/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/fankebang.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/fankhome.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/fankuweb.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -34386,7 +34374,6 @@
 [/gai.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/gaiamount.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/gaiaworkforce.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/gaibang365.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/gaibar.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/gaibieshu.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/gaicas.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -40467,7 +40454,6 @@
 [/haha33.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/haha360.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/haha365.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/haha9911.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/hahack.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/hahaertong.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/hahait.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -40806,7 +40792,6 @@
 [/handfree.work/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/handone.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/handongkj.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/handongruanjian.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/handpk.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/handsfree.work/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/handu.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -41664,7 +41649,6 @@
 [/hbnz.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/hbomick.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/hbooker.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/hboxs.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/hbpangu.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/hbpch.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/hbpengxi.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -41690,7 +41674,6 @@
 [/hbrcxcl.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/hbrdt.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/hbrebond.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/hbrfxh.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/hbriso.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/hbrmhospital.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/hbrsks.co/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -45104,7 +45087,6 @@
 [/huajianmed.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/huajiantong.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/huajiao.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/huajiaow.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/huajiaowu.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/huajicnc.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/huajieai.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -48183,7 +48165,6 @@
 [/ijunxun.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/ijuzhong.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/ijzhang.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/ik123.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/ik3cloud.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/ikafan.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/ikahe.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -48986,7 +48967,6 @@
 [/iotyeas.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/iotyes.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/iouluo.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/ioxunyun.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/ip-guard.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/ip-soc.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/ip.plus/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -49093,7 +49073,6 @@
 [/ipplus360.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/ippsport.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/ippzone.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/ipr007.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/ipr114.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/ipr123.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/iprabc.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -50100,7 +50079,6 @@
 [/jcbmt.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/jccchina.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/jccinema.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/jccjtwl.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/jccpay.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/jccsoc.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/jccug.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -50489,7 +50467,6 @@
 [/jfagroup.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/jfapp.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/jfbcb.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/jfbuilding.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/jfchinese.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/jfcjt.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/jfcoo.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -53138,7 +53115,6 @@
 [/jsjdzf.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/jsjeda.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/jsjform.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/jsjfz.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/jsjgbxg.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/jsjgtz.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/jsjhtz.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -55573,7 +55549,6 @@
 [/kjycx.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/kjyicdn.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/kjykcdn.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/kjyun123.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/kjzhan.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/kjzj.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/kjzx.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -56792,7 +56767,6 @@
 [/laimaidi.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/lainzy.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/laiqi.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/laiqm.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/laiqukankan.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/laird-tek.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/laisai.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -57121,7 +57095,6 @@
 [/laomaotao.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/laomaotao.org/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/laomaotaopan.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/laomatou.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/laomo.me/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/laomoe.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/laomu.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -58971,7 +58944,6 @@
 [/liunian.info/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/liunianbanxia.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/liunn.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/liurq.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/liushen.fun/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/liushidong.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/liushuishiyin.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -59426,7 +59398,6 @@
 [/logodao.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/logodashi.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/logohhh.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/logoly.pro/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/logoqq.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/logory.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/logosheji.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -61507,7 +61478,6 @@
 [/mashangshijie.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/mashangxue123.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/mashiro.me/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/mashrabiya-screen.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/masikkk.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/masjfc.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/masjinquan.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -62678,7 +62648,6 @@
 [/microdiode.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/microdreams.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/microfotos.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/microfountain.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/micronetpay.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/microrui.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/microsate.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -62906,7 +62875,6 @@
 [/mineharmony.cc/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/minei.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/minekuai.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/mineplugin.org/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/minerhome.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/mineru.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/minesage.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -65291,7 +65259,6 @@
 [/ncwsxh.org/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/ncwsxx.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/ncxhrc.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/ncxinshou.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/ncxuw.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/ncyscb.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/ncyunqi.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -66589,7 +66556,6 @@
 [/nmpfkj.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/nmrdata.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/nmslwsnd.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/nmt2.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/nmufh.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/nmvps.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/nmwbk.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -68765,7 +68731,6 @@
 [/pan-good.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/pan-ics.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/pan-key.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/pan131.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/pan8.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/panabit.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/panaihua.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -73806,7 +73771,6 @@
 [/reconova.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/recordpharm.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/recovery-soft.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/recovery-transfer.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/recoye.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/recuvachina.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/recycle366.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -78352,7 +78316,6 @@
 [/shjyou.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/shjyyx.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/shjzfs.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/shjzfutures.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/shjzzjf.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/shkaihang.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/shkamoer.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -79655,7 +79618,6 @@
 [/siomxity.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/sipai.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/sipaphoto.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/sipatsaw.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/sipcdc.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/sipco.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/sipedu.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -82031,7 +81993,6 @@
 [/suoluomei.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/suorang.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/suosihulian.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/suotn.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/suoxin5.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/suoyiren.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/supafa.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -82326,7 +82287,6 @@
 [/swordofmorning.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/swords.center/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/swordtt.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/swpubar.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/swq242xc54.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/swrjzxw.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/swsbw.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -83436,7 +83396,6 @@
 [/szstariver.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/szstartec.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/szsti.org/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/szstndzsw.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/szstyle.cc/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/szsuanli.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/szsunwin.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -83458,6 +83417,7 @@
 [/sztalent.org/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/sztanzo.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/sztara.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
+[/sztbkj.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/sztc.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/sztd123.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/szte.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -86301,7 +86261,6 @@
 [/togocareer.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/togogo.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/togoo.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/tohfox.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/tohosting.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/tohosting.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/tohours.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -88676,7 +88635,6 @@
 [/upxuan.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/upyun.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/upzxt.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/upzxt.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/uq-express.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/uqbike.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/uqche.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -89017,7 +88975,6 @@
 [/v78q.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/v84tz11w7.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/v8gb.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/v977.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/v9b5n91.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/va-etong.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/vaakwe.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -90863,7 +90820,6 @@
 [/wdfxw.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/wdgf.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/wdghy.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/wdiyi.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/wdj21.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/wdjimg.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/wdjiyili.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -92128,7 +92084,6 @@
 [/whpu.lenovo.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/whpx.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/whqcbj.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/whqcpx.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/whqcst.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/whqianxing.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/whqjjt.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -93081,7 +93036,6 @@
 [/workbuddy.ai/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/workbuddy.host/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/workbuddy.link/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/workchat.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/workec.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/workehr.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/workerman.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -98347,7 +98301,6 @@
 [/xzgtjt.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/xzgxwq.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/xzhclub.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/xzhh966888.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/xzhhbfesco.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/xzhichang.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/xzhizao.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -100103,7 +100056,6 @@
 [/yingyuxiaoshuo.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/yingzhantong.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/yingzhongshare.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/yingzicms.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/yingzt.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/yinhai.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/yinhang123.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -101885,7 +101837,6 @@
 [/yu-electronics.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/yu163.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/yu4l.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/yu7l.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/yu7s.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/yuaigongwu.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/yuaiweiwu.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -102120,7 +102071,6 @@
 [/yuetu.tech/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/yuetuvip.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/yuetuvip.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/yuewanggd.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/yuewei007.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/yueweimusic.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/yuewen.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
@@ -104570,7 +104520,6 @@
 [/zhengwutong.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/zhengxiaoling.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/zhengxinbao.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
-[/zhengxing021.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/zhengxingzhijia.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/zhengyang-tek.com/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
 [/zhengyaokeji.net/]https://223.5.5.5/dns-query https://1.12.12.12/dns-query
